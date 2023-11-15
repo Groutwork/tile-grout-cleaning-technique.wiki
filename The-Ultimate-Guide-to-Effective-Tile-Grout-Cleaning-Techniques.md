@@ -8,15 +8,25 @@ Before delving into the cleaning techniques, it's crucial to recognize why maint
 ## Essential Tools and Materials
 To embark on a successful tile and grout cleaning journey, gather the following tools and materials:
 ### Tools:
+
 **Soft-bristle brush or an old toothbrush:** Ideal for scrubbing grout lines without causing damage to the surface.
+
 **Microfiber cloths or mop**: Ensures a thorough and streak-free cleaning process.
+
 **Grout brush or an electric toothbrush:** Helpful for tackling tough stains in grout lines.
+
 **Bucket:** To mix cleaning solutions and for easy access to water.
+
 ### Materials:
+
 **White vinegar:** A natural and effective cleaning agent.
+
 **Baking soda:** An abrasive yet gentle scrubbing agent.
+
 **Commercial tile and grout cleaner:** Choose a product suitable for your tile type.
+
 **Hydrogen peroxide:** Effective in removing stubborn stains and mildew.
+
 **Grout sealer**: Essential for preventing future stains and maintaining cleanliness.
 
 ## Step-by-Step Cleaning Techniques
